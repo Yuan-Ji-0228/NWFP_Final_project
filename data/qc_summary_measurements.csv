@@ -1,0 +1,79 @@
+variable,n_raw_values,n_after_qc,pct_removed
+Flow (l/s) [Catchment 4 After  2013/08/13],175202,119770,31.64
+Flow (l/s) [Catchment 5],187955,157095,16.42
+Flow (l/s) [Catchment 6],186344,161194,13.5
+Flow (l/s) [Catchment 12],156028,126943,18.64
+Flow (l/s) [Catchment 13],188298,160493,14.77
+Water Temperature Flume (oC) [Catchment 4 After  2013/08/13],177480,119849,32.47
+Water Temperature Flume (oC) [Catchment 5],189077,158210,16.33
+Water Temperature Flume (oC) [Catchment 6],187864,162611,13.44
+Water Temperature Flume (oC) [Catchment 12],157494,128376,18.49
+Water Temperature Flume (oC) [Catchment 13],193092,164347,14.89
+Nitrite and Nitrate (mg/l) [Catchment 4 After  2013/08/13],82558,45533,44.85
+Nitrite and Nitrate (mg/l) [Catchment 5],89487,80272,10.3
+Nitrite and Nitrate (mg/l) [Catchment 6],66478,60108,9.58
+Nitrite and Nitrate (mg/l) [Catchment 12],12492,11629,6.91
+Nitrite and Nitrate (mg/l) [Catchment 13],28360,27085,4.5
+Ammonia (mg/l) [Catchment 4 After  2013/08/13],89245,68917,22.78
+Ammonia (mg/l) [Catchment 5],86894,68590,21.06
+Ammonia (mg/l) [Catchment 6],68695,63026,8.25
+Ammonia (mg/l) [Catchment 12],15039,13945,7.27
+Ammonia (mg/l) [Catchment 13],31937,26348,17.5
+Ammonium (mg/l) [Catchment 4 After  2013/08/13],89306,68916,22.83
+Ammonium (mg/l) [Catchment 5],86894,68590,21.06
+Ammonium (mg/l) [Catchment 6],68695,63021,8.26
+Ammonium (mg/l) [Catchment 12],15039,13945,7.27
+Ammonium (mg/l) [Catchment 13],31937,26310,17.62
+Conductivity (uS/cm) [Catchment 4 After  2013/08/13],89877,76361,15.04
+Conductivity (uS/cm) [Catchment 5],87666,77308,11.82
+Conductivity (uS/cm) [Catchment 6],68326,64569,5.5
+Conductivity (uS/cm) [Catchment 12],14981,14733,1.66
+Conductivity (uS/cm) [Catchment 13],32310,31947,1.12
+Dissolved Oxygen (%) [Catchment 4 After  2013/08/13],81622,68352,16.26
+Dissolved Oxygen (%) [Catchment 5],87669,80556,8.11
+Dissolved Oxygen (%) [Catchment 6],64177,61844,3.64
+Dissolved Oxygen (%) [Catchment 12],15038,14773,1.76
+Dissolved Oxygen (%) [Catchment 13],31704,31467,0.75
+pH () [Catchment 4 After  2013/08/13],90665,76498,15.63
+pH () [Catchment 5],87669,80230,8.49
+pH () [Catchment 6],68692,64285,6.42
+pH () [Catchment 12],15039,14481,3.71
+pH () [Catchment 13],32311,31254,3.27
+Water Temperature Flow-cell (oC) [Catchment 4 After  2013/08/13],90775,77089,15.08
+Water Temperature Flow-cell (oC) [Catchment 5],87735,77376,11.81
+Water Temperature Flow-cell (oC) [Catchment 6],68697,64830,5.63
+Water Temperature Flow-cell (oC) [Catchment 12],14984,14740,1.63
+Water Temperature Flow-cell (oC) [Catchment 13],32318,31956,1.12
+Turbidity (FNU) [Catchment 4 After  2013/08/13],89411,77143,13.72
+Turbidity (FNU) [Catchment 5],87735,78836,10.14
+Turbidity (FNU) [Catchment 6],68697,64830,5.63
+Turbidity (FNU) [Catchment 12],15041,14603,2.91
+Turbidity (FNU) [Catchment 13],32317,31729,1.82
+Fluorescent Dissolved Organic Matter (ug/l QSU) [Catchment 4 After  2013/08/13],90734,76834,15.32
+Fluorescent Dissolved Organic Matter (ug/l QSU) [Catchment 5],87683,79656,9.15
+Fluorescent Dissolved Organic Matter (ug/l QSU) [Catchment 6],68314,64267,5.92
+Fluorescent Dissolved Organic Matter (ug/l QSU) [Catchment 12],15015,14591,2.82
+Fluorescent Dissolved Organic Matter (ug/l QSU) [Catchment 13],32049,31784,0.83
+Total Phosphorus (mg/l) [Catchment 5],45414,42828,5.69
+Ortho Phosphorus (mg/l) [Catchment 5],45167,42424,6.07
+Precipitation (mm) [Site],188637,179906,4.63
+Air Temperature (oC) [Site],207579,172271,17.01
+Relative Humidity (% RH) [Site],207552,151233,27.13
+Wind Speed (km/h) [Site],207585,198753,4.25
+Wind Direction (o) [Site],207585,198753,4.25
+Solar Radiation (W/m2) [Site],207585,198753,4.25
+Precipitation (mm) [Catchment 4 After  2013/08/13],179022,172822,3.46
+Precipitation (mm) [Catchment 5],188423,182430,3.18
+Precipitation (mm) [Catchment 6],187934,186095,0.98
+Precipitation (mm) [Catchment 12],184661,177424,3.92
+Precipitation (mm) [Catchment 13],192459,186468,3.11
+Soil Temperature @ 15cm Depth (oC) [Catchment 4 After  2013/08/13],125567,119507,4.83
+Soil Temperature @ 15cm Depth (oC) [Catchment 5],195391,188731,3.41
+Soil Temperature @ 15cm Depth (oC) [Catchment 6],188308,184036,2.27
+Soil Temperature @ 15cm Depth (oC) [Catchment 12],188556,181197,3.9
+Soil Temperature @ 15cm Depth (oC) [Catchment 13],196109,188959,3.65
+Soil Moisture @ 10cm Depth (%) [Catchment 4 After  2013/08/13],123447,117387,4.91
+Soil Moisture @ 10cm Depth (%) [Catchment 5],195538,189245,3.22
+Soil Moisture @ 10cm Depth (%) [Catchment 6],188383,186551,0.97
+Soil Moisture @ 10cm Depth (%) [Catchment 12],188214,181389,3.63
+Soil Moisture @ 10cm Depth (%) [Catchment 13],196160,190193,3.04

@@ -1,0 +1,5 @@
+flux,n_raw,n_after_ssitc,n_after_ustar,pct_removed_total
+CO2_flux,87080,80019,69679.0,20.0
+CH4_flux,53757,45449,39401.0,26.7
+LE,87003,69398,,
+H,92756,84285,,

@@ -1,0 +1,12 @@
+test,result,verdict
+1. stock change,44.35 -> 53.78 t C/ha = +2.36 t C/ha/yr,the anomaly
+   depth sensitivity,5cm=1.16  10cm=2.32  15cm=3.49  30cm=6.97,scales linearly; concentration change does not
+2. sampling allocation,pooled +2.36 vs field-balanced +2.36 t C/ha/yr (7 fields),ELIMINATED
+3. 2016 grid densification,50 m-only fields give +2.78 t C/ha/yr (vs +2.36 for all),ELIMINATED - anomaly is larger without them
+4. analytical drift / carbonate,"SOM +24.5% vs Total C +24.1%, SOM:C ratio p=0.86",ELIMINATED - two independent methods in lockstep
+5. organic amendment (FYM),"d15N 5.930 -> 6.008 permil, p=0.38",ELIMINATED - manure is 15N-enriched
+6. d13C and C:N,d13C -28.82 -> -29.90 (p=3e-24); C:N 8.58 -> 9.69,"POSITIVE SIGNAL - fresher, N-poorer material"
+   d13C~C%% relationship 2012,"r=-0.472, p=8.8e-06",intact
+   d13C~C%% relationship 2016,"r=+0.056, p=5.6e-01",ABSENT
+7. paired sampling points,"n=70: C up at 68/70, d13C down at 67/70, p=9e-19, r(dC,d13C)=-0.51",not spatial - same points changed
+8. sampling-date effect,2012: r=-0.286 (p=0.010); 2016: r=-0.434 (p=0.000),"ELIMINATED - later date gives LOWER C, opposite to observed"

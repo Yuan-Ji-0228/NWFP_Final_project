@@ -1,0 +1,11 @@
+estimator,rate_tC_ha_yr,basis,note
+observed (measured surveys),2.3558937296075833,0-10 cm measured,2012 -> 2016 gridded surveys
+"IPCC Tier 1, class unchanged (nominal)",0.0,0-30 cm,F ratio identical at both ends -> dC = 0
+"IPCC Tier 1, class unchanged (high_intensity)",0.0,0-30 cm,F ratio identical at both ends -> dC = 0
+"IPCC Tier 1, class unchanged (severely_degraded)",0.0,0-30 cm,F ratio identical at both ends -> dC = 0
+"IPCC Tier 1, class unchanged (improved_medium)",0.0,0-30 cm,F ratio identical at both ends -> dC = 0
+"IPCC Tier 1, class unchanged (improved_high)",0.0,0-30 cm,F ratio identical at both ends -> dC = 0
+"IPCC Tier 1, hypothetical nominal -> improved_medium",0.3104658943209874,applied to measured baseline,upper bound if a management change HAD occurred
+"IPCC Tier 1, hypothetical nominal -> improved_high",0.5885546310913582,applied to measured baseline,upper bound if a management change HAD occurred
+"IPCC Tier 1, hypothetical high_intensity -> improved_high",0.9003510935308642,applied to measured baseline,upper bound if a management change HAD occurred
+"IPCC Tier 1, hypothetical nominal -> high_intensity",-0.2217613530864197,applied to measured baseline,upper bound if a management change HAD occurred

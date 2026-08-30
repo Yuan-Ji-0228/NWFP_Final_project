@@ -1,0 +1,4 @@
+catchment,best_model,best_R2
+C4,persistence,0.617
+C5,persistence,0.589
+C6,xgboost,0.406
